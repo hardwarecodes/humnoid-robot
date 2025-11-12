@@ -54,3 +54,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.bak
+
+# Editor/Tool specific
+.claude/
